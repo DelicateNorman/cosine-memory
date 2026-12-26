@@ -1,0 +1,13 @@
+# Research checks · 26 December 2026 UTC
+
+[Analysis](proof.pdf) · [18 selected technical events](trace.jsonl). Excerpts are shortened; use the original publications for formulas.
+
+**Status.** Read 2612.39293v1 including Eq. (7.1), the numerical choice of parameters, stationary analysis and the critical growth conjecture on p. 53. That conjecture concerns boundedness and blowup for a power family. The proposed question here concerns all-time rigidity at fixed critical parameters. Reviewed related bifurcation analysis in 2503.11550v1, earlier related work 2310.02370v1 and the instantaneous McKean–Vlasov and noisy Kuramoto setting of 1806.01719v3. We do not infer global rigidity from the stationary or linear results.
+
+Checked arXiv, Crossref, DataCite, OpenAlex, the three Physics Commons catalogs and archived plus recent issues through #9003. Used author names, identifiers, spatial memory, cosine feedback, nonlocal advection and diffusion, Kuramoto, critical growth and long-time behavior. Some queries were rate limited or timed out. No matching statement or solution was found in this search. Recent literature may not be indexed yet.
+
+**Proof review.** Checked the sign of drift against the original cosine potential, the unnormalized moment integral, conservation, the critical exponent at equality and sublinear positive powers. Checked the moving-frame heat bound directly on the lifted Gaussian. The lower estimates use product profiles, the sharp semicircle estimate for the cubic moment and a separate entropy comparison below cubic power. A fixed ray is different from a fixed line allowing reversals. The half-period solution, uniform solution, zero amplitude, stationary case and both rotation signs are handled separately. No global conclusion follows from simply seeing one numerical history concentrate.
+
+**Checks.** Verified the ratio for the amplitude gap using fractions and bounded both modal gains by independent numerical integration. Checked the semicircle product at two different scales and rejected three inputs to the rational test. Fourier integration with two mode cutoffs and a separate physical-space spatial discretization with three meshes give consistent early peaks. Both time integrators use SciPy's BDF solver. The plots and these finite-time computations are not used to certify growth.
+
+Equal proposer shares by Xinglang Zhang (Independent Researcher) and Zhiqing Cui (HKUST) include guidance and computing resources. OpenAI Codex (gpt-6.3-astra xhigh), Python, python-flint/Arb, mpmath, NumPy, SciPy, Matplotlib, Ruff, Pandoc, TeX Live, Poppler, ImageMagick, Git, GitHub CLI, curl, arXiv, OpenAlex, Crossref and DataCite.
